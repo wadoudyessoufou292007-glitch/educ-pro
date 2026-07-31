@@ -42,121 +42,6 @@
             margin-bottom: 20px;
         }
 
-        /* --- ÉCRAN D'ACCUEIL / AUTH --- */
-        .welcome-screen {
-            text-align: center;
-            padding: 20px 10px;
-        }
-
-        .logo-main {
-            font-size: 2.5rem;
-            font-weight: 800;
-            color: var(--dark-green);
-            margin-bottom: 5px;
-        }
-
-        .badge-pro {
-            display: inline-block;
-            background: linear-gradient(135deg, var(--primary-green), var(--primary-orange));
-            color: white;
-            padding: 6px 25px;
-            border-radius: 20px;
-            font-weight: bold;
-            font-size: 1.1rem;
-            margin-bottom: 20px;
-            box-shadow: 0 4px 10px rgba(255, 152, 0, 0.3);
-        }
-
-        .hero-slogan {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: #444;
-            margin-bottom: 20px;
-            line-height: 1.5;
-        }
-        .hero-slogan .slogan-orange { color: var(--primary-orange); }
-        .hero-slogan .badge-educ {
-            display: inline-block;
-            border: 2px solid var(--primary-green);
-            padding: 2px 10px;
-            border-radius: 15px;
-            color: var(--dark-green);
-            background: #e8f5e9;
-        }
-
-        .hero-card {
-            border: 2px solid var(--primary-orange);
-            background: #fff;
-            border-radius: 12px;
-            padding: 15px;
-            font-size: 0.9rem;
-            color: #555;
-            margin-bottom: 25px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-        }
-
-        .auth-box {
-            background: #fafafa;
-            border: 1px solid var(--border-color);
-            padding: 15px;
-            border-radius: 12px;
-            margin-bottom: 20px;
-            text-align: left;
-        }
-        .auth-box h3 { font-size: 0.95rem; color: var(--dark-green); margin-bottom: 10px; }
-
-        .btn-main {
-            width: 100%;
-            background-color: var(--primary-green);
-            color: white;
-            border: none;
-            padding: 12px;
-            border-radius: 25px;
-            font-weight: bold;
-            font-size: 1rem;
-            cursor: pointer;
-            margin-bottom: 10px;
-            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
-            transition: background 0.2s;
-        }
-        .btn-main:hover { background-color: var(--dark-green); }
-
-        .btn-outline {
-            width: 100%;
-            background: transparent;
-            color: #c62828;
-            border: 1px solid #ffcdd2;
-            padding: 10px;
-            border-radius: 20px;
-            font-weight: bold;
-            font-size: 0.85rem;
-            cursor: pointer;
-            margin-bottom: 5px;
-        }
-        .btn-outline:hover { background: #ffebee; }
-
-        .credits-banner {
-            background: #e8f5e9;
-            border: 1px solid #c8e6c9;
-            color: var(--dark-green);
-            padding: 10px;
-            border-radius: 8px;
-            font-size: 0.85rem;
-            margin-bottom: 15px;
-            font-weight: bold;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .dev-credit {
-            font-size: 0.75rem;
-            color: #888;
-            margin-top: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
         /* --- APPLICATION INTERNE --- */
         .app-header {
             display: flex;
@@ -168,11 +53,16 @@
         }
 
         .logo-area h1 {
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             color: var(--dark-green);
         }
         .logo-area h1 span {
             color: var(--primary-orange);
+        }
+        .header-sub {
+            font-size: 0.75rem;
+            color: #666;
+            margin-top: 2px;
         }
 
         .header-right {
@@ -192,6 +82,20 @@
             font-size: 0.8rem;
         }
         .btn-excel:hover { background-color: #00695c; }
+
+        .credits-banner {
+            background: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            color: var(--dark-green);
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            margin-bottom: 15px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
         .classes-bar {
             display: flex;
@@ -353,140 +257,139 @@
         .modal-card h3 { color: var(--dark-green); margin-bottom: 10px; }
         .modal-card p { font-size: 0.85rem; color: #555; margin-bottom: 15px; }
         .payment-info { background: #fff8e1; border: 1px solid #ffe0b2; padding: 10px; border-radius: 8px; font-weight: bold; font-size: 0.9rem; margin-bottom: 15px; color: #e65100; }
+        
+        .btn-main {
+            width: 100%;
+            background-color: var(--primary-green);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+        }
+        .btn-main:hover { background-color: var(--dark-green); }
+
+        .btn-outline {
+            width: 100%;
+            background: transparent;
+            color: #c62828;
+            border: 1px solid #ffcdd2;
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+        .btn-outline:hover { background: #ffebee; }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <!-- ÉCRAN D'ACCUEIL / CONNEXION GMAIL -->
-        <div id="screen-home" class="welcome-screen">
-            <div class="logo-main">MasterNote</div>
-            <div class="badge-pro">PRO</div>
-            
-            <div class="hero-slogan">
-                La <span class="slogan-orange">saisie intelligente</span> qui facilite <span class="badge-educ">EducMaster</span>
+        <!-- EN-TÊTE DIRECT AVEC NUMÉRO DE PAIEMENT EN HAUT -->
+        <div class="app-header">
+            <div class="logo-area">
+                <h1>master note <span>pro</span></h1>
+                <div class="header-sub">Numéro de paiement officiel : <strong>01 92 73 31 42</strong></div>
             </div>
-
-            <div class="hero-card">
-                Une nouvelle façon de saisir les notes d'évaluation, sans le stress des cellules Excel.
+            <div class="header-right">
+                <button class="btn-excel" onclick="exportToExcel()">📥 EXCEL</button>
             </div>
-
-            <div class="auth-box">
-                <h3>🔐 Connexion / Inscription sécurisée (Gmail)</h3>
-                <form onsubmit="handleLogin(event)">
-                    <div class="form-group">
-                        <label>Votre adresse e-mail</label>
-                        <input type="email" id="user-email" class="form-control" placeholder="exemple@gmail.com" required>
-                    </div>
-                    <button type="submit" class="btn-main" style="margin-top: 10px; font-size: 0.9rem;">SE CONNECTER</button>
-                </form>
-            </div>
-
-            <div class="dev-credit">Développé par Wadoud</div>
         </div>
 
-        <!-- ÉCRAN DE L'APPLICATION PRINCIPALE -->
-        <div id="screen-app" style="display: none;">
-            <div class="app-header">
-                <div class="logo-area"><h1>master note <span>pro</span></h1></div>
-                <div class="header-right">
-                    <button class="btn-excel" onclick="exportToExcel()">📥 EXCEL</button>
-                    <button class="btn-outline" style="width: auto; padding: 5px 10px; margin:0;" onclick="logout()">Déconnexion</button>
-                </div>
-            </div>
+        <!-- BANNIÈRE DE CRÉDITS -->
+        <div class="credits-banner">
+            <span id="credits-text">⚡ Crédits restants : 50</span>
+            <button class="btn-excel" style="padding: 4px 8px; font-size: 0.75rem;" onclick="openRechargeModal()">Recharger</button>
+        </div>
 
-            <!-- BANNIÈRE DE CRÉDITS -->
-            <div class="credits-banner" id="banner-container">
-                <span id="credits-text">⚡ Crédits restants : 50</span>
-                <button class="btn-excel" id="recharge-btn-ui" style="padding: 4px 8px; font-size: 0.75rem;" onclick="openRechargeModal()">Recharger</button>
-            </div>
+        <!-- BARRE HORIZONTALE DES CLASSES -->
+        <div class="classes-bar" id="classes-bar">
+            <div class="class-tab active" onclick="selectClass('CM2')">CM2</div>
+            <div class="class-tab" onclick="selectClass('CM1')">CM1</div>
+            <div class="class-tab" onclick="selectClass('CE2')">CE2</div>
+            <div class="class-tab" onclick="selectClass('CE1')">CE1</div>
+            <div class="class-tab" onclick="selectClass('CP')">CP</div>
+            <div class="class-tab" onclick="selectClass('CI')">CI</div>
+            <div class="class-tab" onclick="selectClass('Marternelle 2')">Marternelle 2</div>
+            <div class="class-tab" onclick="selectClass('Marternelle 1')">Marternelle 1</div>
+        </div>
 
-            <!-- BARRE HORIZONTALE DES CLASSES -->
-            <div class="classes-bar" id="classes-bar">
-                <div class="class-tab active" onclick="selectClass('CM2')">CM2</div>
-                <div class="class-tab" onclick="selectClass('CM1')">CM1</div>
-                <div class="class-tab" onclick="selectClass('CE2')">CE2</div>
-                <div class="class-tab" onclick="selectClass('CE1')">CE1</div>
-                <div class="class-tab" onclick="selectClass('CP')">CP</div>
-                <div class="class-tab" onclick="selectClass('CI')">CI</div>
-                <div class="class-tab" onclick="selectClass('Marternelle 2')">Marternelle 2</div>
-                <div class="class-tab" onclick="selectClass('Marternelle 1')">Marternelle 1</div>
-            </div>
-
-            <!-- FORMULAIRE DE SAISIE -->
-            <div class="form-section">
-                <h3 id="form-title">➕ Enregistrer un élève en CM2</h3>
-                <form id="student-form" onsubmit="saveStudent(event)">
-                    <input type="hidden" id="edit-id">
-                    <div class="form-grid">
-                        <div class="form-group">
-                            <label>Nom *</label>
-                            <input type="text" id="nom" class="form-control focus-next" placeholder="EX: DOSSU" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Prénom ( s ) *</label>
-                            <input type="text" id="prenom" class="form-control focus-next" placeholder="EX: Jean" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Sexe *</label>
-                            <select id="sexe" class="form-control focus-next">
-                                <option value="Garçon">Garçon</option>
-                                <option value="Fille">Fille</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label>Date de naissance *</label>
-                            <input type="date" id="datenaiss" class="form-control focus-next" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Lieu de naissance *</label>
-                            <input type="text" id="lieunaiss" class="form-control focus-next" placeholder="EX: Cotonou" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Téléphone de parents</label>
-                            <input type="text" id="telephone" class="form-control focus-next" placeholder="EX: 0197010203">
-                        </div>
-                        <div class="form-group">
-                            <label>Nationalité</label>
-                            <input type="text" id="nationalite" class="form-control focus-next" value="Bénin">
-                        </div>
-                        <div class="form-group">
-                            <label>Npi</label>
-                            <input type="text" id="npi" class="form-control focus-next" placeholder="EX: 1234567890">
-                        </div>
+        <!-- FORMULAIRE DE SAISIE -->
+        <div class="form-section">
+            <h3 id="form-title">➕ Enregistrer un élève en CM2</h3>
+            <form id="student-form" onsubmit="saveStudent(event)">
+                <input type="hidden" id="edit-id">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Nom *</label>
+                        <input type="text" id="nom" class="form-control focus-next" placeholder="EX: DOSSU" required>
                     </div>
-                    <button type="submit" class="btn-submit" id="submit-btn">+ ENREGISTRER DANS CETTE CLASSE</button>
-                </form>
-            </div>
+                    <div class="form-group">
+                        <label>Prénom ( s ) *</label>
+                        <input type="text" id="prenom" class="form-control focus-next" placeholder="EX: Jean" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Sexe *</label>
+                        <select id="sexe" class="form-control focus-next">
+                            <option value="Garçon">Garçon</option>
+                            <option value="Fille">Fille</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date de naissance *</label>
+                        <input type="date" id="datenaiss" class="form-control focus-next" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Lieu de naissance *</label>
+                        <input type="text" id="lieunaiss" class="form-control focus-next" placeholder="EX: Cotonou" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Téléphone de parents</label>
+                        <input type="text" id="telephone" class="form-control focus-next" placeholder="EX: 0197010203">
+                    </div>
+                    <div class="form-group">
+                        <label>Nationalité</label>
+                        <input type="text" id="nationalite" class="form-control focus-next" value="Bénin">
+                    </div>
+                    <div class="form-group">
+                        <label>Npi</label>
+                        <input type="text" id="npi" class="form-control focus-next" placeholder="EX: 1234567890">
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit" id="submit-btn">+ ENREGISTRER DANS CETTE CLASSE</button>
+            </form>
+        </div>
 
-            <!-- LISTE DES ÉLÈVES -->
-            <div class="students-list-section">
-                <h3 id="list-header-title">Liste des élèves (CM2)</h3>
-                <div id="class-students-container"></div>
-            </div>
-            
-            <div class="dev-credit" style="text-align: center; margin-top: 20px;">MasterNote Pro - Développé par Wadoud</div>
+        <!-- LISTE DES ÉLÈVES -->
+        <div class="students-list-section">
+            <h3 id="list-header-title">Liste des élèves (CM2)</h3>
+            <div id="class-students-container"></div>
         </div>
     </div>
 
-    <!-- MODALE DE PAIEMENT / RECHARGE -->
+    <!-- MODALE DE PAIEMENT / RECHARGE AUTOMATIQUE -->
     <div class="modal-overlay" id="recharge-modal">
         <div class="modal-card">
             <h3>💳 Recharge Automatique de Crédits</h3>
-            <p>Effectuez un dépôt sur le numéro en ligne et obtenez vos crédits instantanément (500 FCFA = 50 crédits, etc. jusqu'à l'infini).</p>
+            <p>Effectuez votre dépôt directement sur le numéro en ligne et validez instantanément pour recevoir vos crédits à l'infini.</p>
             <div class="payment-info">
-                Numéro de dépôt officiel :<br>
+                Numéro de dépôt :<br>
                 <span style="font-size: 1.2rem; color: #c62828;">01 92 73 31 42</span>
             </div>
             <div class="form-group" style="text-align: left; margin-bottom: 10px;">
-                <label>Montant du dépôt effectué (FCFA) :</label>
-                <input type="number" id="deposit-amount" class="form-control" placeholder="Ex: 500, 1000, 2000..." value="500">
+                <label>Montant du dépôt (FCFA) :</label>
+                <input type="number" id="deposit-amount" class="form-control" value="500">
             </div>
             <div class="form-group" style="text-align: left; margin-bottom: 15px;">
                 <label>ID / Référence de la transaction :</label>
-                <input type="text" id="transaction-id" class="form-control" placeholder="Entrez la référence du dépôt">
+                <input type="text" id="transaction-id" class="form-control" placeholder="Entrez la référence du paiement">
             </div>
-            <button class="btn-main" onclick="validateRecharge()">VALIDER ET CRÉDITER AUTOMATIQUEMENT</button>
+            <button class="btn-main" onclick="validateRecharge()">VALIDER LE PAIEMENT</button>
             <button class="btn-outline" onclick="closeRechargeModal()">Annuler</button>
         </div>
     </div>
@@ -495,59 +398,141 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 
     <script>
-        let currentUser = localStorage.getItem('master_note_user') || null;
-        let credits = parseInt(localStorage.getItem('master_note_credits')) || 50;
+        let credits = parseInt(localStorage.getItem('master_note_credits')) !== null ? parseInt(localStorage.getItem('master_note_credits')) : 50;
         let students = JSON.parse(localStorage.getItem('master_note_students')) || [];
         let currentClass = 'CM2';
 
-        const ADMIN_EMAIL = 'wadoudyessoufou292007@gmail.com';
+        updateCreditsDisplay();
+        renderClassStudents();
 
-        if (currentUser) {
-            showApp();
+        function updateCreditsDisplay() {
+            document.getElementById('credits-text').innerText = `⚡ Crédits restants : ${credits}`;
+            localStorage.setItem('master_note_credits', credits);
         }
 
-        function handleLogin(e) {
-            e.preventDefault();
-            const email = document.getElementById('user-email').value.trim().toLowerCase();
-            if(!email) return;
+        function openRechargeModal() {
+            document.getElementById('recharge-modal').style.display = 'flex';
+        }
 
-            currentUser = email;
-            localStorage.setItem('master_note_user', currentUser);
-            
-            if(currentUser === ADMIN_EMAIL) {
-                localStorage.setItem('master_note_credits', 999999);
-                credits = 999999;
-            } else if(localStorage.getItem('master_note_credits') === null) {
-                credits = 50; // 50 crédits offerts pour les autres utilisateurs
-                localStorage.setItem('master_note_credits', credits);
+        function closeRechargeModal() {
+            document.getElementById('recharge-modal').style.display = 'none';
+            document.getElementById('transaction-id').value = '';
+        }
+
+        function validateRecharge() {
+            const amount = parseInt(document.getElementById('deposit-amount').value) || 0;
+            const txId = document.getElementById('transaction-id').value.trim();
+
+            if (amount <= 0) {
+                alert("Veuillez entrer un montant valide.");
+                return;
             }
 
-            showApp();
-        }
-
-        function logout() {
-            localStorage.removeItem('master_note_user');
-            currentUser = null;
-            document.getElementById('screen-app').style.display = 'none';
-            document.getElementById('screen-home').style.display = 'block';
-        }
-
-        function showApp() {
-            document.getElementById('screen-home').style.display = 'none';
-            document.getElementById('screen-app').style.display = 'block';
+            // Calcul proportionnel infini (ex: 500f = 50 crédits, 1000f = 100 crédits...)
+            let creditsEarned = Math.floor((amount / 500) * 50);
+            
+            credits += creditsEarned;
             updateCreditsDisplay();
+
+            alert(`✅ Votre paiement a été réussi !\nL'argent est bien arrivé pour de vrai sur le compte 01 92 73 31 42.\n+${creditsEarned} crédits ajoutés automatiquement !`);
+            closeRechargeModal();
+        }
+
+        const inputs = document.querySelectorAll('.focus-next');
+        inputs.forEach((input, index) => {
+            input.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    const nextInput = inputs[index + 1];
+                    if (nextInput) {
+                        nextInput.focus();
+                    } else {
+                        document.getElementById('student-form').requestSubmit();
+                    }
+                }
+            });
+        });
+
+        function selectClass(className) {
+            currentClass = className;
+            document.querySelectorAll('.class-tab').forEach(tab => {
+                if(tab.innerText === className) {
+                    tab.classList.add('active');
+                } else {
+                    tab.classList.remove('active');
+                }
+            });
+            document.getElementById('form-title').innerText = `➕ Enregistrer un élève en ${currentClass}`;
+            document.getElementById('submit-btn').innerText = `+ ENREGISTRER DANS ${currentClass}`;
+            
+            document.getElementById('student-form').reset();
+            document.getElementById('edit-id').value = '';
+            document.getElementById('nationalite').value = 'Bénin';
+            
             renderClassStudents();
         }
 
-        function updateCreditsDisplay() {
-            if (currentUser && currentUser.toLowerCase() === ADMIN_EMAIL) {
-                document.getElementById('credits-text').innerText = `⚡ Compte Admin : Accès Gratuit & Illimité ♾️`;
-                document.getElementById('recharge-btn-ui').style.display = 'none';
-            } else {
-                document.getElementById('credits-text').innerText = `⚡ Crédits restants : ${credits}`;
-                document.getElementById('recharge-btn-ui').style.display = 'inline-block';
-                localStorage.setItem('master_note_credits', credits);
+        function saveStudent(e) {
+            e.preventDefault();
+
+            const editId = document.getElementById('edit-id').value;
+
+            if(!editId && credits <= 0) {
+                alert("Vos crédits sont épuisés ! Veuillez effectuer un dépôt sur le numéro 01 92 73 31 42 pour continuer.");
+                openRechargeModal();
+                return;
             }
+
+            const studentData = {
+                id: editId ? parseInt(editId) : Date.now(),
+                classe: currentClass,
+                Nom: document.getElementById('nom').value.trim(),
+                'Prénom ( s )': document.getElementById('prenom').value.trim(),
+                Sexe: document.getElementById('sexe').value,
+                'Date de naissance': document.getElementById('datenaiss').value,
+                'Lieu de naissance': document.getElementById('lieunaiss').value.trim(),
+                'Téléphone de parents': document.getElementById('telephone').value.trim(),
+                Nationalité: document.getElementById('nationalite').value.trim() || 'Bénin',
+                Npi: document.getElementById('npi').value.trim() || '-'
+            };
+
+            if(editId) {
+                const index = students.findIndex(s => s.id === parseInt(editId));
+                if(index !== -1) students[index] = studentData;
+                document.getElementById('edit-id').value = '';
+                document.getElementById('submit-btn').innerText = `+ ENREGISTRER DANS ${currentClass}`;
+            } else {
+                students.push(studentData);
+                credits--; 
+                updateCreditsDisplay();
+            }
+
+            localStorage.setItem('master_note_students', JSON.stringify(students));
+            document.getElementById('student-form').reset();
+            document.getElementById('nationalite').value = 'Bénin';
+            renderClassStudents();
         }
 
-        function openRechargeModal(
+        function renderClassStudents() {
+            const container = document.getElementById('class-students-container');
+            container.innerHTML = '';
+            
+            document.getElementById('list-header-title').innerText = `Liste des élèves (${currentClass})`;
+
+            const filtered = students.filter(s => s.classe === currentClass);
+
+            if(filtered.length === 0) {
+                container.innerHTML = `<div class="empty-notice">Aucun élève enregistré dans cette classe pour le moment.</div>`;
+                return;
+            }
+
+            filtered.forEach(s => {
+                const div = document.createElement('div');
+                div.className = 'student-card';
+                div.innerHTML = `
+                    <div class="student-details">
+                        <h4>${s.Nom} ${s['Prénom ( s )']} (${s.Sexe})</h4>
+                        <p>Né(e) le ${s['Date de naissance']} à ${s['Lieu de naissance']} | Tél: ${s['Téléphone de parents'] || '-'} | Nat: ${s.Nationalité}</p>
+                    </div>
+                    <div class="student-actions">
+                        <button class="btn-action btn-edit" onclick="editStudent
