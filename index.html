@@ -42,7 +42,6 @@
             margin-bottom: 20px;
         }
 
-        /* --- APPLICATION INTERNE --- */
         .app-header {
             display: flex;
             justify-content: space-between;
@@ -235,7 +234,7 @@
             border: 1px dashed var(--border-color);
         }
 
-        /* --- MODALE DE PAIEMENT / RECHARGE --- */
+        /* MODALE DE PAIEMENT */
         .modal-overlay {
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
@@ -290,7 +289,7 @@
 <body>
 
     <div class="container">
-        <!-- EN-TÊTE DIRECT AVEC NUMÉRO DE PAIEMENT EN HAUT -->
+        <!-- EN-TÊTE DIRECT AVEC NUMÉRO DE PAIEMENT OFFICIEL -->
         <div class="app-header">
             <div class="logo-area">
                 <h1>master note <span>pro</span></h1>
@@ -301,13 +300,13 @@
             </div>
         </div>
 
-        <!-- BANNIÈRE DE CRÉDITS -->
+        <!-- BANNIÈRE DE CRÉDITS (50 OFFERTS AU DÉPART) -->
         <div class="credits-banner">
             <span id="credits-text">⚡ Crédits restants : 50</span>
             <button class="btn-excel" style="padding: 4px 8px; font-size: 0.75rem;" onclick="openRechargeModal()">Recharger</button>
         </div>
 
-        <!-- BARRE HORIZONTALE DES CLASSES -->
+        <!-- BARRE DES CLASSES -->
         <div class="classes-bar" id="classes-bar">
             <div class="class-tab active" onclick="selectClass('CM2')">CM2</div>
             <div class="class-tab" onclick="selectClass('CM1')">CM1</div>
@@ -319,7 +318,7 @@
             <div class="class-tab" onclick="selectClass('Marternelle 1')">Marternelle 1</div>
         </div>
 
-        <!-- FORMULAIRE DE SAISIE -->
+        <!-- FORMULAIRE DE SAISIE DIRECT -->
         <div class="form-section">
             <h3 id="form-title">➕ Enregistrer un élève en CM2</h3>
             <form id="student-form" onsubmit="saveStudent(event)">
@@ -372,11 +371,11 @@
         </div>
     </div>
 
-    <!-- MODALE DE PAIEMENT / RECHARGE AUTOMATIQUE -->
+    <!-- MODALE DE PAIEMENT AUTOMATIQUE -->
     <div class="modal-overlay" id="recharge-modal">
         <div class="modal-card">
             <h3>💳 Recharge Automatique de Crédits</h3>
-            <p>Effectuez votre dépôt directement sur le numéro en ligne et validez instantanément pour recevoir vos crédits à l'infini.</p>
+            <p>Effectuez votre dépôt directement sur le numéro officiel ci-dessous pour alimenter votre compte en temps réel.</p>
             <div class="payment-info">
                 Numéro de dépôt :<br>
                 <span style="font-size: 1.2rem; color: #c62828;">01 92 73 31 42</span>
@@ -386,7 +385,7 @@
                 <input type="number" id="deposit-amount" class="form-control" value="500">
             </div>
             <div class="form-group" style="text-align: left; margin-bottom: 15px;">
-                <label>ID / Référence de la transaction :</label>
+                <label>Référence / ID de transaction :</label>
                 <input type="text" id="transaction-id" class="form-control" placeholder="Entrez la référence du paiement">
             </div>
             <button class="btn-main" onclick="validateRecharge()">VALIDER LE PAIEMENT</button>
@@ -394,11 +393,11 @@
         </div>
     </div>
 
-    <!-- Librairie SheetJS -->
+    <!-- SheetJS pour Excel -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 
     <script>
-        let credits = parseInt(localStorage.getItem('master_note_credits')) !== null ? parseInt(localStorage.getItem('master_note_credits')) : 50;
+        let credits = localStorage.getItem('master_note_credits') !== null ? parseInt(localStorage.getItem('master_note_credits')) : 50;
         let students = JSON.parse(localStorage.getItem('master_note_students')) || [];
         let currentClass = 'CM2';
 
@@ -428,13 +427,12 @@
                 return;
             }
 
-            // Calcul proportionnel infini (ex: 500f = 50 crédits, 1000f = 100 crédits...)
             let creditsEarned = Math.floor((amount / 500) * 50);
             
             credits += creditsEarned;
             updateCreditsDisplay();
 
-            alert(`✅ Votre paiement a été réussi !\nL'argent est bien arrivé pour de vrai sur le compte 01 92 73 31 42.\n+${creditsEarned} crédits ajoutés automatiquement !`);
+            alert(`✅ Votre paiement a été réussi !\nVotre paiement est bien arrivé pour de vrai sur le compte 01 92 73 31 42.\n+${creditsEarned} crédits ajoutés avec succès !`);
             closeRechargeModal();
         }
 
@@ -535,4 +533,6 @@
                         <p>Né(e) le ${s['Date de naissance']} à ${s['Lieu de naissance']} | Tél: ${s['Téléphone de parents'] || '-'} | Nat: ${s.Nationalité}</p>
                     </div>
                     <div class="student-actions">
-                        <button class="btn-action btn-edit" onclick="editStudent
+                        <button class="btn-action btn-edit" onclick="editStudent(${s.id})">Modifier</button>
+                        <button class="btn-action btn-delete" onclick="deleteStudent(${s.id})">Supprimer</button>
+                    <
